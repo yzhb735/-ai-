@@ -1,0 +1,3 @@
+streamlit run "1-源代码/travel_web_bot.py"
+
+秘钥：sk-c06f26257a3f4706b8e467ca296a33e4

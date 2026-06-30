@@ -1,0 +1,10 @@
+# PyCharm编辑器缓存
+.idea/
+*.iml
+# 密钥环境文件（如果你后续用.env本地存密钥）
+.env
+# 临时导出的对话文档
+*.txt
+*.docx
+__pycache__/
+*.pyc
